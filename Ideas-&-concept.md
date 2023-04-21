@@ -47,7 +47,7 @@
 10. Applicatie voor boekenclubs: Goodreads, Meetup, Bookclubz, Litsy
 * Filters op genre, locatie, interesses, messaging-functies, persoonlijke profielen met foto's en biografieën.
 ***
-##Bronnen
+## Bronnen
 ### 1. Dating-applicatie
 * Bumble. (2023). https://bumble.com/
 * Hinge. (2023). https://hinge.co/
@@ -78,7 +78,7 @@
 * Preply. (2023). https://preply.com/
 * Verbling. (2023). https://www.verbling.com/
 
-###6. Applicatie voor taaluitwisseling
+### 6. Applicatie voor taaluitwisseling
 * HelloTalk. (2023). https://www.hellotalk.com/
 * Language Exchange. (2023). https://www.mylanguageexchange.com/
 * Speaky. (2023). https://www.speaky.com/
