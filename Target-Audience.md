@@ -7,6 +7,7 @@
 * Het kan ook belangrijk zijn om de taal te leren voor professionele doeleinden, zoals internationale handel, zakelijke relaties of werken in het buitenland.
 * Een andere motivatie kan zijn om zichzelf te ontwikkelen en hun perspectief op de wereld te verbreden.
 
+***
 
 ### Wensen en uitdagingen
 * Ze willen taalpartners vinden met vergelijkbare interesses en taalniveau.
