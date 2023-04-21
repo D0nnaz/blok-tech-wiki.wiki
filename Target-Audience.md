@@ -1,5 +1,5 @@
 ### Wat we weten van deze mensen
-* De doelgroep heeft interesse in het aanleren van nieuwe taalvaardigheden en het verbeteren van bestaande taalvaardigheden.
+* De doelgroep heeft interesse in het leren van een nieuwe taal en het verbeteren van bestaande taalvaardigheden.
 * De reden voor het leren van de taal is dat ze graag willen communiceren met native speakers en nieuwe culturele inzichten willen opdoen.
 * Ze hebben de voorkeur om samen met anderen te leren, omdat dit kan helpen om gemotiveerd te blijven.
 * De doelgroep kan in het begin zeer gemotiveerd zijn, maar deze motivatie neemt na verloop van tijd af.
