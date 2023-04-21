@@ -15,6 +15,11 @@
 14. Applicatie voor vrijwilligerswerk
 15. Applicatie voor huisdierenoppas
 
+
+
+
+
+
 1. Dating-applicatie: Tinder, Bumble, Hinge, OkCupid
 * Swipe-functies, filters op locatie en interesses, messaging-functies, video calls, persoonlijke profielen met foto's en biografieën.
 
