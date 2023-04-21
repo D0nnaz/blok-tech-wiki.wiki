@@ -1,20 +1,3 @@
-### Brainstorm
-1. Dating-applicatie
-2. Applicatie voor het vinden van een huisgenoot
-3. Carpool-applicatie
-4. Applicatie voor het vinden van een reisgenoot
-5. Tutor-applicatie
-6. Applicatie voor taaluitwisseling
-7. Applicatie voor het vinden van vrienden
-8. Jobmatching-applicatie
-9. Applicatie voor het vinden van een match voor huisdieren
-10. Muziekmatchingsapplicatie
-11. Applicatie voor boekenclubs
-12. Applicatie voor het delen van kookideeën
-13. Studie-applicatie
-14. Applicatie voor vrijwilligerswerk
-15. Applicatie voor huisdierenoppas
-
 ### Applicatie voor taaluitwisseling
 Wanneer ik een nieuwe taal wil leren, wil ik een applicatie waarmee ik kan communiceren met native speakers, zodat ik mijn spreekvaardigheid kan oefenen en feedback kan krijgen op mijn uitspraak en grammatica. Ik wil me kunnen aanmelden voor gesprekken met mensen die dezelfde taal willen leren, en de app moet het gemakkelijk maken om gesprekken te plannen en te voeren op een tijdstip dat voor ons beiden uitkomt.
 
