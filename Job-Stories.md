@@ -1,7 +1,7 @@
-### Applicatie voor taaluitwisseling<br>
+### Applicatie voor taaluitwisseling
 Wanneer ik een nieuwe taal wil leren, wil ik een applicatie waarmee ik kan communiceren met native speakers, zodat ik mijn spreekvaardigheid kan oefenen en feedback kan krijgen op mijn uitspraak en grammatica. Ik wil me kunnen aanmelden voor gesprekken met mensen die dezelfde taal willen leren, en de app moet het gemakkelijk maken om gesprekken te plannen en te voeren op een tijdstip dat voor ons beiden uitkomt.
 
-<br
+
 ### Applicatie voor het vinden van een reisgenoot<br>
 Wanneer ik op zoek ben naar een reisgenoot, wil ik een applicatie waarmee ik mensen kan vinden die dezelfde interesses hebben als ik en die op dezelfde datums willen reizen, zodat we samen kunnen reizen en de kosten kunnen delen. Ik wil me kunnen aanmelden en mijn reisplannen kunnen delen, en de app moet het gemakkelijk maken om potentiële reisgenoten te vinden en contact met hen op te nemen om te bespreken of we goed bij elkaar passen.
 <br>
