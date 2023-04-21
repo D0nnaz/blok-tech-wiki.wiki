@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/D0nnaz/blok-tech-wiki/wiki/Ideas-&-concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
+* [Target Audience](https://github.com/D0nnaz/blok-tech-wiki/wiki/Target-Audience)
 * [Job Stories](https://github.com/D0nnaz/blok-tech-wiki/wiki/Job-Stories)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
