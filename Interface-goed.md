@@ -1,5 +1,5 @@
 ###Lo-fi
-![image](https://user-images.githubusercontent.com/92280247/233793782-03e04d85-475a-4222-b4ed-bf2215cf5394.png)
+![image](https://user-images.githubusercontent.com/92280247/233793813-e5ab4711-0d47-4a73-a046-70cfbf7c393f.png)
 
 ***
 
