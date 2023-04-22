@@ -22,4 +22,4 @@ https://nl.pinterest.com/pin/422281205841432/
 
 ## Typography 
 
-![image](https://user-images.githubusercontent.com/92280247/233799063-33dc866f-5803-4154-a84e-766b470caa94.png)
+![image](https://user-images.githubusercontent.com/92280247/233799086-7ec3459b-8ca5-4908-81bf-4067c58625d5.png)
