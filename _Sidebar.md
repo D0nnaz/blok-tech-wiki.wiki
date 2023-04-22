@@ -18,7 +18,7 @@
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
 ## Client-side
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
+* [Progressive Enhancement](https://github.com/D0nnaz/blok-tech-wiki/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
 * [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
