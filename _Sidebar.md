@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/D0nnaz/blok-tech-wiki/wiki/Job-Stories)
 * [Requirements](https://github.com/D0nnaz/blok-tech-wiki/wiki/Requirement-list-goed)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [Interface](https://github.com/D0nnaz/blok-tech-wiki/wiki/Interface-goed)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
