@@ -13,6 +13,7 @@
 * Er moet een mechanisme zijn waarmee je feedback kunt geven over jouw taalpartners, zodat andere gebruikers kunnen zien welke taalpartners betrouwbaar en behulpzaam zijn.
 * Er moet een (video) call functie zijn, zodat je de taal kunt oefenen door te praten met jouw taalpartners.
 * Er kan een spraakfunctie zijn, zodat je de taal kunt oefenen door te praten met jouw taalpartners.
+* Er moet een light en dark mode optie zijn.
 ### Could-have:
 * Er kan een gamification-element zijn, zoals een taalquiz, om gebruikers te motiveren hun taalvaardigheden te verbeteren.
 * Er kan een koppeling zijn met social media-platforms, zodat je jouw taalpartners beter kunt leren kennen en jouw communicatie kunt uitbreiden naar andere platforms.
