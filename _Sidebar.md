@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/D0nnaz/blok-tech-wiki/wiki/Target-Audience)
 * [Job Stories](https://github.com/D0nnaz/blok-tech-wiki/wiki/Job-Stories)
 * [Requirements](https://github.com/D0nnaz/blok-tech-wiki/wiki/Requirement-list-goed)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
+* [Design & Styling](https://github.com/D0nnaz/blok-tech-wiki/wiki/Design-goed)
 * [Interface](https://github.com/D0nnaz/blok-tech-wiki/wiki/Interface-goed)
 
 ## Configuration
