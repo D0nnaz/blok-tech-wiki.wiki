@@ -16,11 +16,10 @@ https://nl.pinterest.com/pin/422281205841432/
 
 ## Colors
 
-![image](https://user-images.githubusercontent.com/92280247/233798848-06e49bae-c0f1-449a-828e-c91a8d710b3f.png)
-
+![image](https://user-images.githubusercontent.com/92280247/233799056-50f763b1-9045-4b33-b37c-c8f6a2a9b2c5.png)
 
 ***
 
 ## Typography 
 
-![image](https://user-images.githubusercontent.com/92280247/233798912-8ec2c345-9bb1-45fe-ad7f-3835589cd9a8.png)
+![image](https://user-images.githubusercontent.com/92280247/233799063-33dc866f-5803-4154-a84e-766b470caa94.png)
