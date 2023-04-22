@@ -11,3 +11,9 @@ Dit is WhatsApp, het ziet er niet uit. Maar het werkt wel.
 ￼
 ![Schermafbeelding 2023-04-22 om 22 15 54](https://user-images.githubusercontent.com/92280247/233805064-fb9a676e-8812-4721-83e4-fba0682e94f9.png)
 Dit is Discord.
+
+
+https://www.w3schools.com/tags/ref_httpmethods.asp
+https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications#making_your_chat_application_work_without_javascript
+https://ktor.io/docs/creating-web-socket-chat.html#prerequisites
+https://medium.com/@bootcampmillionaire/what-i-learned-about-websockets-by-building-a-real-time-chat-application-using-socket-io-3d9e163e504
