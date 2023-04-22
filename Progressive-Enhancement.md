@@ -1,6 +1,10 @@
 
 Progressive enhancement is een aanpak in webontwikkeling waarbij een website of webapplicatie ontworpen wordt zodat deze werkt met of zonder bepaalde technologieën, zoals JavaScript, CSS of afbeeldingen. Deze aanpak zorgt ervoor dat de kerninhoud en functionaliteit voor alle gebruikers toegankelijk zijn, ongeacht hun apparaat, browser of netwerkcondities.
 
+Er zijn veel chatcomponenten beschikbaar in de praktijk die kunnen worden aangepast aan de vereisten van de matching applicatie. Enkele voorbeelden zijn Facebook Messenger, WhatsApp, Slack en Discord.
+
+Als JavaScript is uitgeschakeld, moet de chatcomponent nog steeds degraderen naar HTML en CSS. Gebruikers kunnen worden doorgestuurd naar een niet-JavaScript-versie van de chatinterface. Je kan server-side scripting gebruiken d.m.v. PHP of Python (weet niet of dit mag). Anders kan je websockets vervangen door traditionele HTTP-requests.  Het is essentieel om ervoor te zorgen dat de kernfunctionaliteit beschikbaar en toegankelijk blijft voor alle gebruikers, ongeacht hun technologische beperkingen.
+
 ![Pasted Graphic](https://user-images.githubusercontent.com/92280247/233804980-9dbd44fe-8b77-4aee-aee7-42f28b5253ce.png)
 Dit is WhatsApp, het ziet er niet uit. Maar het werkt wel.
 
