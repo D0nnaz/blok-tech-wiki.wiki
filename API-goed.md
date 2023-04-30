@@ -15,4 +15,8 @@ Web Speech API: maakt spraakherkenning en -synthese mogelijk in de webbrowser, w
 
 Web Notifications API: maakt de weergave van desktopmeldingen aan de gebruiker mogelijk. Hoewel deze API kan worden gebruikt om de gebruiker op de hoogte te stellen van nieuwe chatberichten, biedt deze niet de real-time communicatiemogelijkheden van de WebSockets API.
 
+Server-Sent Events (SSE) API
+Die gebruikt eigenlijk een enkele verbinding om continue stromen van gegevens van de server naar de client te verzenden. SSE is voornamelijk geschikt voor het verzenden van één richting van gegevens van de server naar de client, terwijl WebSockets geschikt is voor tweerichtingsverkeer tussen de client en de server.
+
+
 Ik koos voor de WebSockets API omdat het een betrouwbare en efficiënte manier biedt om real-time chatfunctionaliteit te implementeren in mijn webapplicatie. Om deze API te gebruiken, moet ik een WebSocket-verbinding tot stand brengen tussen de client en de server met behulp van het WebSocket-object in JavaScript. Zodra de verbinding tot stand is gebracht, kan ik berichten in realtime verzenden en ontvangen met behulp van de methoden send() en onmessage. Paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
