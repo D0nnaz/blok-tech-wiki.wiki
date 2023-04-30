@@ -1,18 +1,18 @@
 ## Job Stories mijn concept
 
-Job Story 1 - Matching/liking:
+**Job Story 1 - Matching/liking:**
 Als een gebruiker wil ik potentiële chatpartners kunnen liken of matchen, zodat ik mensen kan vinden die dezelfde taal willen leren als ik en met wie ik graag wil chatten.
 
-Job Story 2 - Filtering:
+**Job Story 2 - Filtering:**
 Als een gebruiker wil ik zoekresultaten kunnen filteren op taalvaardigheidsniveau en leeftijd, zodat ik alleen de meest relevante chatpartners zie.
 
-Job Story 3 - Zoeken:
+**Job Story 3 - Zoeken:**
 Als een gebruiker wil ik de mogelijkheid hebben om te zoeken op taal, zodat ik snel potentiële chatpartners kan vinden die dezelfde taal willen leren als ik.
 
-Job Story 4 - Chat:
+**Job Story 4 - Chat:**
 Als een gebruiker wil ik de mogelijkheid hebben om te chatten met andere gebruikers, zodat ik mijn taalvaardigheid kan verbeteren door te praten met mensen die dezelfde taal willen leren als ik.
 
-Job Story 5 - Inloggen/ account aanmaken:
+**Job Story 5 - Inloggen/ account aanmaken:**
 Als een gebruiker wil ik een account kunnen aanmaken en inloggen op de app, zodat ik mijn persoonlijke gegevens kan opslaan en toegang heb tot de app-functies, zoals het matchen, filteren, zoeken en chatten met andere gebruikers.
 
 Uiteindelijk heb ik voor de chatfunctie gekozen.
