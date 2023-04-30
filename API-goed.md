@@ -1,5 +1,5 @@
 ## API
-Om een chatfunctie te implementeren in mijn webapplicatie, heb ik verschillende native web-API's onderzocht. Alle info komt van de eigen sites en extra onderzoek is gedaan op externe sites.
+Om een chatfunctie te implementeren in mijn webapplicatie, heb ik verschillende native web-API's onderzocht. 
 
 De WebSockets API maakt real-time communicatie mogelijk tussen de client (d.w.z. de webbrowser) en de server via een enkele TCP-verbinding. Dit maakt het een ideale keuze voor het implementeren van een chatfunctie die directe updates en reacties vereist.
 
