@@ -1,3 +1,9 @@
+##Concept
+De webapplicatie die ik ga maken, heeft als doel mensen te helpen nieuwe talen te leren door middel van chatten met andere gebruikers. Het belangrijkste kenmerk van deze app is de chatfunctie, waarmee gebruikers in contact kunnen komen met andere mensen die dezelfde taal willen leren. Of je nu een beginner bent of al wat meer gevorderd, je kunt in deze chatroom mensen vinden met wie je op hetzelfde niveau zit en samen aan je taalvaardigheden werken.
+
+In deze chatroom kun je met andere gebruikers praten en elkaar helpen bij het leren van de taal. Als je bijvoorbeeld een beginner bent, kun je samen met iemand die de taal beter beheerst, oefenen met simpele zinnen en uitdrukkingen. Andersom kan een ervaren spreker van de taal van jou als beginner wat meer complexere woorden en zinnen aanleren. Op deze manier kunnen gebruikers van alle niveaus met elkaar samenwerken en van elkaar leren.
+***
+
 ## Brainstorm
 1. Dating-applicatie
 2. Applicatie voor het vinden van een huisgenoot
