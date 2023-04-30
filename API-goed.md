@@ -1,13 +1,18 @@
-Om de gebruikerservaring te verbeteren, kunnen web-API's zoals WebSockets of Server-Sent Events worden gebruikt aan de client-side om real-time updates en meldingen aan gebruikers te bieden. Bovendien kunnen API's zoals Geolocation of Push Notifications verdere context en functionaliteit bieden aan de chatcomponent.
+## API
+Om een chatfunctie te implementeren in mijn webapplicatie, heb ik verschillende native web-API's onderzocht. Alle info komt van de eigen sites en extra onderzoek is gedaan op externe sites.
 
-WebSockets:
-https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications
+De WebSockets API maakt real-time communicatie mogelijk tussen de client (d.w.z. de webbrowser) en de server via een enkele TCP-verbinding. Dit maakt het een ideale keuze voor het implementeren van een chatfunctie die directe updates en reacties vereist.
 
-Server-Sent Events:
-https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
+TCP staat voor Transmission Control Protocol en is een protocol dat wordt gebruikt voor de communicatie tussen computers over een netwerk, zoals het internet. Een TCP-verbinding is een gevestigde connectie tussen twee computers, die wordt gebruikt om gegevens tussen hen uit te wisselen.
 
-Geolocation:
-https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API
+In het geval van de WebSockets API wordt er gebruik gemaakt van een enkele TCP-verbinding tussen de webbrowser van de gebruiker en de server waarop de applicatie draait. Deze verbinding wordt geopend wanneer de gebruiker de webapplicatie start en blijft open gedurende de sessie. Dit stelt de client (webbrowser) in staat om in real-time gegevens te verzenden en te ontvangen van de server zonder dat er steeds opnieuw verbinding hoeft te worden gemaakt.
 
-Push Notifications:
-https://developer.mozilla.org/en-US/docs/Web/API/Push_API/Using_the_Push_API
+Andere API's die ik heb overwogen zijn onder meer:
+
+WebRTC API: maakt peer-to-peer-communicatie mogelijk tussen webbrowsers, inclusief audio- en videostreaming. Deze API is echter meer geschikt voor videoconferencing en real-time mediadelen dan voor chat op basis van tekst.
+
+Web Speech API: maakt spraakherkenning en -synthese mogelijk in de webbrowser, wat kan worden gebruikt om spraakgebaseerde chat te implementeren. Deze API is echter nog experimenteel en heeft beperkte ondersteuning in verschillende browsers.
+
+Web Notifications API: maakt de weergave van desktopmeldingen aan de gebruiker mogelijk. Hoewel deze API kan worden gebruikt om de gebruiker op de hoogte te stellen van nieuwe chatberichten, biedt deze niet de real-time communicatiemogelijkheden van de WebSockets API.
+
+Ik koos voor de WebSockets API omdat het een betrouwbare en efficiënte manier biedt om real-time chatfunctionaliteit te implementeren in mijn webapplicatie. Om deze API te gebruiken, moet ik een WebSocket-verbinding tot stand brengen tussen de client en de server met behulp van het WebSocket-object in JavaScript. Zodra de verbinding tot stand is gebracht, kan ik berichten in realtime verzenden en ontvangen met behulp van de methoden send() en onmessage. Paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
