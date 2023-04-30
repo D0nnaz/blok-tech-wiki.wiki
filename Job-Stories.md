@@ -15,6 +15,8 @@ Als een gebruiker wil ik de mogelijkheid hebben om te chatten met andere gebruik
 Job Story 5 - Inloggen/ account aanmaken:
 Als een gebruiker wil ik een account kunnen aanmaken en inloggen op de app, zodat ik mijn persoonlijke gegevens kan opslaan en toegang heb tot de app-functies, zoals het matchen, filteren, zoeken en chatten met andere gebruikers.
 
+Uiteindelijk heb ik voor de chatfunctie gekozen.
+
 ## Job stories concepten en meerdere features
 ### Applicatie voor taaluitwisseling
 Wanneer ik een nieuwe taal wil leren, wil ik een applicatie waarmee ik kan communiceren met native speakers, zodat ik mijn spreekvaardigheid kan oefenen en feedback kan krijgen op mijn uitspraak en grammatica. Ik wil me kunnen aanmelden voor gesprekken met mensen die dezelfde taal willen leren, en de app moet het gemakkelijk maken om gesprekken te plannen en te voeren op een tijdstip dat voor ons beiden uitkomt.
