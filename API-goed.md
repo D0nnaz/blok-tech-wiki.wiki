@@ -7,7 +7,7 @@ TCP staat voor Transmission Control Protocol en is een protocol dat wordt gebrui
 
 In het geval van de WebSockets API wordt er gebruik gemaakt van een enkele TCP-verbinding tussen de webbrowser van de gebruiker en de server waarop de applicatie draait. Deze verbinding wordt geopend wanneer de gebruiker de webapplicatie start en blijft open gedurende de sessie. Dit stelt de client (webbrowser) in staat om in real-time gegevens te verzenden en te ontvangen van de server zonder dat er steeds opnieuw verbinding hoeft te worden gemaakt.
 
-Andere API's die ik heb overwogen zijn onder meer:
+Andere API's waar ik naar gekeken heb zijn:
 
 WebRTC API: maakt peer-to-peer-communicatie mogelijk tussen webbrowsers, inclusief audio- en videostreaming. Deze API is echter meer geschikt voor videoconferencing en real-time mediadelen dan voor chat op basis van tekst.
 
@@ -19,4 +19,6 @@ Server-Sent Events (SSE) API
 Die gebruikt eigenlijk een enkele verbinding om continue stromen van gegevens van de server naar de client te verzenden. SSE is voornamelijk geschikt voor het verzenden van één richting van gegevens van de server naar de client, terwijl WebSockets geschikt is voor tweerichtingsverkeer tussen de client en de server.
 
 
-Ik koos voor de WebSockets API omdat het een betrouwbare en efficiënte manier biedt om real-time chatfunctionaliteit te implementeren in mijn webapplicatie. Om deze API te gebruiken, moet ik een WebSocket-verbinding tot stand brengen tussen de client en de server met behulp van het WebSocket-object in JavaScript. Zodra de verbinding tot stand is gebracht, kan ik berichten in realtime verzenden en ontvangen met behulp van de methoden send() en onmessage. Paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
+Ik koos voor de WebSockets API omdat het een betrouwbare en efficiënte manier biedt om real-time chatfunctionaliteit te implementeren in mijn webapplicatie. Om deze API te gebruiken, moet ik een WebSocket-verbinding tot stand brengen tussen de client en de server met behulp van het WebSocket-object in JavaScript. Zodra de verbinding tot stand is gebracht, kan ik berichten in realtime verzenden en ontvangen met behulp van de methoden send() en onmessage. Verder heb ik ook voor deze gekozen, omdat Ivo dit mij aangeraden heeft.
+
+Een paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
