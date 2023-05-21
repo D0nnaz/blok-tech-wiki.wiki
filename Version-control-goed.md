@@ -4,7 +4,7 @@ Write about how you version control your application.
 Voor mijn huidige project heb ik ervoor gekozen om geen verschillende branches te gebruiken voor verschillende features. Momenteel werk ik aan één feature (chat) en ik heb gemerkt dat het direct beïnvloeden van de hoofdcode (server-side) in dit geval handig is. Het stelt me in staat om onmiddellijk te zien of de wijzigingen die ik aanbreng goed werken en of ze de beoogde resultaten opleveren. 
 
 ### How do you write your commit messages?
-De stappen die ik doorloop zijn: ik open terminal > schrijf de command **cd blok-tech** > **ls** > **git status** > **git add .** > **git commit -m blabla** > **git push** > **git status** > Github checken
+De stappen die ik doorloop zijn: ik open terminal > schrijf de command **cd blok-tech** > **ls** > **git status** > **git add .** > **git commit -m _message_** > **git push** > **git status** > GitHub checken
 
 
 ### When do you commit?
