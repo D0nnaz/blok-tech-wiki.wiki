@@ -9,7 +9,6 @@ Ik heb gekozen voor het Dracula theme. De reden voor mijn keuze voor dit thema i
 
 
 Wat betreft het lettertype, gebruik ik het Minecraft-lettertype. Dit komt omdat dit lettertype voor mij goed leesbaar is en omdat ik het leuk vind om mijn programmeeromgeving zo persoonlijk mogelijk te maken. Het Minecraft-lettertype maakt het werken aan projecten net iets leuker.
-![Schermafbeelding 2023-05-21 om 19 40 50](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/6ff14adb-8821-474e-b0c3-790d08c60067)
 
 
 ### Do you use any specific extensions that you find handy?
