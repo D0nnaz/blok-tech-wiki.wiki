@@ -16,6 +16,9 @@ In mijn code-editors, zoals Visual Studio Code (VSC) en Google Chrome, maak ik g
 
 https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/b5a9f4ec-43d8-421c-af30-d16ae4e256f2
 
+https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/5bd62150-a9a6-4310-89ed-ee86cf2f7346
+
+
 
 https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/2843491b-b9f0-440f-88b9-564c96c44bd5
 
@@ -49,3 +52,4 @@ Ik heb ervoor gekozen om de standaard terminal te gebruiken op mijn Mac, op mijn
 Wat betreft de prompt, ben ik tevreden met de huidige weergave waarin ik de huidige map kan zien. Ik heb geen behoefte gehad om de prompt aan te passen. Daarnaast heb ik ook geen gebruik gemaakt van aliases om aangepaste opdrachtafkortingen te maken.
 
 <img width="586" alt="Schermafbeelding 2023-05-21 om 19 42 07" src="https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/09eb6ebb-c1e6-463f-abad-b1ca7947a3a5">
+***
