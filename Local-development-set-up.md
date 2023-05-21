@@ -23,6 +23,8 @@ https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/2843491b-b9f0-440f-88b9
 Ik heb ook extensies geïnstalleerd in mijn Google Chrome-browser. Een color picker-extensie stelt me in staat om kleuren te selecteren en te controleren, en de "Dimensions"-extensie geeft me inzicht in de dimensies van objecten en helpt bij het uitlijnen. Daarnaast maak ik gebruik van de "Web Developer"-extensie om de functionaliteit van mijn websites te testen zonder JavaScript en CSS, wat handig is voor het debuggen en optimaliseren van prestaties.
 
 Naast functionele voordelen voegen sommige extensies ook een leuke en positieve sfeer toe aan mijn programmeerervaring. "Vscode-pets" voegt schattige virtuele pets toe aan mijn VSC-editor, die gezelschap bieden tijdens het werken.
+
+
 <img width="392" alt="Schermafbeelding 2023-05-21 om 19 40 07" src="https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/38df079b-8812-43b8-ae58-d038d6591cd5">
 
 
