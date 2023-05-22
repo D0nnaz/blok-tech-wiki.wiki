@@ -10,7 +10,7 @@
 * [Version Control](https://github.com/D0nnaz/blok-tech-wiki/wiki/Version-control-goed)
 * [Local Dev Environment](https://github.com/D0nnaz/blok-tech-wiki/wiki/Local-development-set-up)
 * [Linters and Standards](https://github.com/D0nnaz/blok-tech-wiki/wiki/linters-&-formatters)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
+* [Deployment](https://github.com/D0nnaz/blok-tech-wiki/wiki/deployment-goed)
 
 ## Server-side
 * [Templating engine](https://github.com/D0nnaz/blok-tech-wiki/wiki/Templating-engines)
