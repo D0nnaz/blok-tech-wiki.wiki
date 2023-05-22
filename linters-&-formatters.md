@@ -17,39 +17,39 @@ In mijn ontwikkelingsproces gebruik ik code-editor-extensies om mijn linters en 
 ### How did you configure the linters and what rules are you using?
 Om ESLint te configureren, heb ik de module.exports syntax gebruikt in een JavaScript-bestand, genaamd .eslintrc.js.
 
-module.exports = {
-  env: {
-    node: true, // Hiermee worden de Node.js globale variabelen ingeschakeld
-    browser: true, // Hiermee worden de browser globale variabelen ingeschakeld
-    commonjs: true, // Hiermee worden de CommonJS globale variabelen ingeschakeld
-    es6: true, // Hiermee worden de ES6 globale variabelen ingeschakeld
-  },
-  extends: "eslint:recommended", // Hiermee wordt de aanbevolen ESLint-configuratie uitgebreid
-  overrides: [], // Hier kunnen aanvullende configuraties voor specifieke bestanden of mappen worden toegevoegd
-  parserOptions: {
-    ecmaVersion: "latest", // Hiermee wordt aangegeven dat de nieuwste ECMAScript-versie wordt gebruikt
-  },
-  rules: {
-    "linebreak-style": ["error", "unix"], // Hiermee wordt Unix-stijl voor regelovergangen afgedwongen
-    quotes: ["error", "double"], // Hiermee worden dubbele aanhalingstekens afgedwongen voor strings
-    semi: ["error", "always"], // Hiermee wordt afgedwongen dat er altijd puntkomma's aan het einde van regels staan
-    indent: ["error", 2], // Hiermee wordt een inkeping van 2 spaties afgedwongen
-    camelcase: "warn", // Hiermee wordt een waarschuwing gegenereerd als camelCase-notatie niet wordt gebruikt
-  },
-};
+* module.exports = {
+*   env: {
+*     node: true, // Hiermee worden de Node.js globale variabelen ingeschakeld
+*     browser: true, // Hiermee worden de browser globale variabelen ingeschakeld
+*     commonjs: true, // Hiermee worden de CommonJS globale variabelen ingeschakeld
+*     es6: true, // Hiermee worden de ES6 globale variabelen ingeschakeld
+*   },
+*   extends: "eslint:recommended", // Hiermee wordt de aanbevolen ESLint-configuratie uitgebreid
+*   overrides: [], // Hier kunnen aanvullende configuraties voor specifieke bestanden of mappen worden toegevoegd
+*   parserOptions: {
+*     ecmaVersion: "latest", // Hiermee wordt aangegeven dat de nieuwste ECMAScript-versie wordt gebruikt
+*   },
+*   rules: {
+*     "linebreak-style": ["error", "unix"], // Hiermee wordt Unix-stijl voor regelovergangen afgedwongen
+*     quotes: ["error", "double"], // Hiermee worden dubbele aanhalingstekens afgedwongen voor strings
+*     semi: ["error", "always"], // Hiermee wordt afgedwongen dat er altijd puntkomma's aan het einde van regels staan
+*     indent: ["error", 2], // Hiermee wordt een inkeping van 2 spaties afgedwongen
+*     camelcase: "warn", // Hiermee wordt een waarschuwing gegenereerd als camelCase-notatie niet wordt gebruikt
+*   },
+* };
 
 Om Stylelint te configuren gebruik ik de settings.json.
 
-"rules": {
-"color-no-invalid-hex": true, // Voorkomt het gebruik van ongeldige hexadecimale kleurwaarden.
-"declaration-block-no-duplicate-properties": true, // Voorkomt duplicatie van eigenschappen in een declaratieblok.
-"string-quotes": "double", // Specificeert dat dubbele aanhalingstekens moeten worden gebruikt voor tekenreeksen.
-"property-no-unknown": true, // Waarschuwt voor het gebruik van onbekende eigenschappen.
-"block-no-empty": true, // Voorkomt lege blokken.
-"selector-no-unsupported-media-feature": true, // Controleert of er geen onondersteunde mediafuncties worden gebruikt in selectors.
-"unit-no-unknown": true, // Waarschuwt voor het gebruik van onbekende eenheden.
-"declaration-block-no-shorthand-property-overrides": true, // Voorkomt het overschrijven van shorthand eigenschappen met individuele eigenschappen in een declaratieblok.
-"selector-pseudo-element-no-unknown": true, // Waarschuwt voor het gebruik van onbekende pseudoelementen in selectors.
-}
+ * "rules": {
+ * "color-no-invalid-hex": true, // Voorkomt het gebruik van ongeldige hexadecimale kleurwaarden.
+ * "declaration-block-no-duplicate-properties": true, // Voorkomt duplicatie van eigenschappen in een declaratieblok.
+ * "string-quotes": "double", // Specificeert dat dubbele aanhalingstekens moeten worden gebruikt voor tekenreeksen.
+ * "property-no-unknown": true, // Waarschuwt voor het gebruik van onbekende eigenschappen.
+ * "block-no-empty": true, // Voorkomt lege blokken.
+ * "selector-no-unsupported-media-feature": true, // Controleert of er geen onondersteunde mediafuncties worden gebruikt in selectors.
+ * "unit-no-unknown": true, // Waarschuwt voor het gebruik van onbekende eenheden.
+ * "declaration-block-no-shorthand-property-overrides": true, // Voorkomt het overschrijven van shorthand eigenschappen met individuele eigenschappen in een declaratieblok.
+* "selector-pseudo-element-no-unknown": true, // Waarschuwt voor het gebruik van onbekende pseudoelementen in selectors.
+ * }
 
 Comments zijn gegenereerd door chatGPT
