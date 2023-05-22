@@ -19,9 +19,8 @@ Bij het onderzoeken van templating engines heb ik drie populaire opties verkend:
 |                  | - Ondersteuning voor de meeste JavaScript-frameworks, waardoor het veelzijdig inzetbaar is. | |
 
 
-<br class="Apple-interchange-newline">
 ### Why did you pick a specific templating engine?
-***
+
 
 Ik heb besloten om voor Handlebars te kiezen, omdat ik nog nieuw ben in templating engines. Handlebars biedt een eenvoudige en overzichtelijke syntax met gebruik van dubbele accolades ({{}}), wat ik persoonlijk veel prettiger vind dan de syntax met <%= %> die sommige andere template-engines gebruiken. Daarnaast heeft Janno, Handlebars aanbevolen. 
 
