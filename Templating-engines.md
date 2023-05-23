@@ -50,7 +50,6 @@ Ik heb besloten om voor Handlebars te kiezen, omdat ik nog nieuw ben in templati
 
 **Bronnen:**
 
-***
 
 **Pug (voorheen Jade):<br>**
 Documentatie: https://pugjs.org/api/getting-started.html<br>
