@@ -45,3 +45,17 @@ Ik heb besloten om voor Handlebars te kiezen, omdat ik nog nieuw ben in templati
 
 * API-referentie: Handlebars heeft een uitgebreide/ gedetailleerde documentatie.
 
+
+Bronnen:
+Pug (voorheen Jade):
+
+Documentatie: https://pugjs.org/api/getting-started.html
+GitHub: https://github.com/pugjs/pug
+EJS (Embedded JavaScript Templates):
+
+Documentatie: https://ejs.co/
+GitHub: https://github.com/mde/ejs
+Handlebars:
+
+Documentatie: https://handlebarsjs.com/
+GitHub: https://github.com/handlebars-lang/handlebars.js
