@@ -45,6 +45,8 @@ Ik heb besloten om voor Handlebars te kiezen, omdat ik nog nieuw ben in templati
 
 * API-referentie: Handlebars heeft een uitgebreide/ gedetailleerde documentatie.
 
+***
+
 
 **Bronnen:**
 
