@@ -1,1 +1,1 @@
-Welcome to the blok-tech-wiki wiki!
+Welcome to my tech wiki blog, where you can discover how this app was created and gain insights into its development process.
