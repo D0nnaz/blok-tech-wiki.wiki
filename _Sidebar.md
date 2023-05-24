@@ -15,7 +15,7 @@
 ## Server-side
 * [Templating engine](https://github.com/D0nnaz/blok-tech-wiki/wiki/Templating-engines)
 * [Application structure](https://github.com/D0nnaz/blok-tech-wiki/wiki/Application-Structure)
-* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+* [Database structure](https://github.com/D0nnaz/blok-tech-wiki/wiki/Database-Structure)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/D0nnaz/blok-tech-wiki/wiki/Progressive-Enhancement)
