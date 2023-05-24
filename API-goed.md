@@ -11,9 +11,9 @@ Primus | primus/primus | Ja | Ja | Ja | Meerdere transportschema's | Aanpasbaar 
 
 Andere API's waar ik naar gekeken heb zijn:
 
-WebRTC API: maakt peer-to-peer-communicatie mogelijk tussen webbrowsers, inclusief audio- en videostreaming. Deze API is echter meer geschikt voor videoconferencing en real-time mediadelen dan voor chat op basis van tekst.
+WebRTC API: maakt peer-to-peer-communicatie mogelijk tussen webbrowsers, inclusief audio- en videostreaming. Deze API is echter meer geschikt voor videobellen en real-time media sharing dan voor chat op basis van tekst.
 
-Web Speech API: maakt spraakherkenning en -synthese mogelijk in de webbrowser, wat kan worden gebruikt om spraakgebaseerde chat te implementeren. Deze API is echter nog experimenteel en heeft beperkte ondersteuning in verschillende browsers.
+Web Speech API: maakt spraakherkenning mogelijk in de webbrowser, wat kan worden gebruikt om spraakgebaseerde chat te implementeren. Deze API is echter nog experimenteel en heeft beperkte ondersteuning in verschillende browsers.
 
 Web Notifications API: maakt de weergave van desktopmeldingen aan de gebruiker mogelijk. Hoewel deze API kan worden gebruikt om de gebruiker op de hoogte te stellen van nieuwe chatberichten, biedt deze niet de real-time communicatiemogelijkheden van de WebSockets API.
 
