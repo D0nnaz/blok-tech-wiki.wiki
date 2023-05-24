@@ -20,7 +20,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/D0nnaz/blok-tech-wiki/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/D0nnaz/blok-tech-wiki/wiki/API-goed)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* [Client-side Component](https://github.com/D0nnaz/blok-tech-wiki/wiki/Client-side)
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
