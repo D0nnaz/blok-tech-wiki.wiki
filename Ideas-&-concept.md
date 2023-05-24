@@ -85,7 +85,7 @@ Hier ga ik specifieker onderzoek doen naar chatfuncties en welke functies ik kan
 
 ***
 
-### Leuke extra toevoegingen
+### Leuke extra toevoegingen (als er tijd is)
 * Bellen
 * Spraakfunctie
 * Gifs/ stickers
@@ -102,6 +102,8 @@ Hier ga ik specifieker onderzoek doen naar chatfuncties en welke functies ik kan
 
 
 ## Bronnen
+Graag wil ik Deniz Akgür bedanken, ze heeft mij heeft geholpen bij het verkrijgen van de benodigde screenshots. 🫶
+
 ### 1. Dating-applicatie
 * Bumble. (2023). https://bumble.com/
 * Hinge. (2023). https://hinge.co/
@@ -161,5 +163,11 @@ Hier ga ik specifieker onderzoek doen naar chatfuncties en welke functies ik kan
 * Goodreads. (2023). https://www.goodreads.com/
 * Litsy. (2023). https://www.litsy.com/
 * Meetup. (2023). https://www.meetup.com/
+
+### Chatapps:
+WhatsApp. (2023). Geraadpleegd op 24 mei 2023 van https://www.whatsapp.com/
+Discord. (2023). Geraadpleegd op 24 mei 2023 van https://discord.com/
 ***
+
+
 Deze applicaties hebben verschillende features die gebruikers kunnen gebruiken om hun match te vinden, zoals swipe-functies, filters op locatie, leeftijd en interesses, persoonlijke profielen met foto's en biografieën, messaging-functies, video calls, en ratings. Sommige applicaties, zoals LinkedIn en Bark, bieden ook meer professionele features, zoals het bekijken van cv's en beoordelingen van eerdere klanten.
