@@ -22,7 +22,3 @@
 * [API's research](https://github.com/D0nnaz/blok-tech-wiki/wiki/API-goed)
 * [Client-side Component](https://github.com/D0nnaz/blok-tech-wiki/wiki/Client-side)
 
-## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
