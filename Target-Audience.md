@@ -24,7 +24,8 @@
 
 
 ### Bronnen
-* https://www.readingrockets.org/article/second-language-acquisition, (2023)
-* https://www.lingo.edu.sg/blog/is-it-better-to-learn-a-new-language-in-a-group-setting-or-private-class#:~:text=Group%20learning%20often%20offers%20a,become%20more%20participative%20and%20uninhibited. , (2023)
-* https://ung.edu/college-of-arts-and-letters/languages/why-study-a-foreign-language.php#:~:text=Foreign%20language%20study%20enhances%20one's,students%20study%20a%20foreign%20language., (2023)
+Reading Rockets. (2023). Second Language Acquisition. Geraadpleegd op 20 mei 2023, van https://www.readingrockets.org/article/second-language-acquisition
 
+Lingo Language School. (2023). Is it better to learn a new language in a group setting or private class? Geraadpleegd op 20 mei 2023, van https://www.lingo.edu.sg/blog/is-it-better-to-learn-a-new-language-in-a-group-setting-or-private-class#:~:text=Group%20learning%20often%20offers%20a,become%20more%20participative%20and%20uninhibited.
+
+University of North Georgia, College of Arts and Letters. (2023). Why study a foreign language? Geraadpleegd op 20 mei 2023, van https://ung.edu/college-of-arts-and-letters/languages/why-study-a-foreign-language.php#:~:text=Foreign%20language%20study%20enhances%20one's,students%20study%20a%20foreign%20language.
