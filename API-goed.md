@@ -1,11 +1,13 @@
 ## API
 Om een chatfunctie te implementeren in mijn webapplicatie, heb ik verschillende native web-API's onderzocht. 
 
-De WebSockets API maakt real-time communicatie mogelijk tussen de client (d.w.z. de webbrowser) en de server via een enkele TCP-verbinding. Dit maakt het een ideale keuze voor het implementeren van een chatfunctie die directe updates en reacties vereist.
-
-TCP staat voor Transmission Control Protocol en is een protocol dat wordt gebruikt voor de communicatie tussen computers over een netwerk, zoals het internet. Een TCP-verbinding is een gevestigde connectie tussen twee computers, die wordt gebruikt om gegevens tussen hen uit te wisselen.
-
-In het geval van de WebSockets API wordt er gebruik gemaakt van een enkele TCP-verbinding tussen de webbrowser van de gebruiker en de server waarop de applicatie draait. Deze verbinding wordt geopend wanneer de gebruiker de webapplicatie start en blijft open gedurende de sessie. Dit stelt de client (webbrowser) in staat om in real-time gegevens te verzenden en te ontvangen van de server zonder dat er steeds opnieuw verbinding hoeft te worden gemaakt.
+WebSocket-bibliotheek | GitHub-repository | Werkt met HTTP | Ondersteunt fallback | Bidirectionele communicatie | Ondersteunde transportschema's | Andere kenmerken
+-- | -- | -- | -- | -- | -- | --
+Socket.IO | socketio/socket.io | Ja | Ja | Ja | WebSocket, HTTP Long Polling | Ondersteuning voor namespaces, rooms, broadcasting
+ws | websockets/ws | Nee | Nee | Ja | WebSocket | Eenvoudig en lichtgewicht, geen externe afhankelijkheden
+uWebSockets.js | uNetworking/uWebSockets.js | Nee | Nee | Ja | WebSocket | Hoge prestaties, lage latentie, ondersteuning voor SSL/TLS
+sockjs | sockjs/sockjs-node | Ja | Ja | Ja | WebSocket, HTTP Streaming | Ondersteuning voor heartbeats, fallback naar polling
+Primus | primus/primus | Ja | Ja | Ja | Meerdere transportschema's | Aanpasbaar met verschillende plugins, uitgebreide fallback-opties
 
 Andere API's waar ik naar gekeken heb zijn:
 
@@ -18,7 +20,6 @@ Web Notifications API: maakt de weergave van desktopmeldingen aan de gebruiker m
 Server-Sent Events (SSE) API
 Die gebruikt eigenlijk een enkele verbinding om continue stromen van gegevens van de server naar de client te verzenden. SSE is voornamelijk geschikt voor het verzenden van één richting van gegevens van de server naar de client, terwijl WebSockets geschikt is voor tweerichtingsverkeer tussen de client en de server.
 
-
-Ik koos voor de WebSockets API omdat het een betrouwbare en efficiënte manier biedt om real-time chatfunctionaliteit te implementeren in mijn webapplicatie. Om deze API te gebruiken, moet ik een WebSocket-verbinding tot stand brengen tussen de client en de server met behulp van het WebSocket-object in JavaScript. Zodra de verbinding tot stand is gebracht, kan ik berichten in realtime verzenden en ontvangen met behulp van de methoden send() en onmessage. Verder heb ik ook voor deze gekozen, omdat Ivo dit mij aangeraden heeft.
+Ik koos voor Socket.IO API omdat het een betrouwbare API is om real-time chatfunctionaliteit te implementeren. Het is een populaire API, dus er is veel over te vinden en het is mogelijk om vragen te stellen aan de community. Verder is de "rooms" functionaliteit erg handig, zo kan je clients in verschillende rooms/ kanalen organiseren en heb je dus een berichten sturen naar bepaalde clients. Ook zijn er namespaces, je kunt onderwerpen scheiden met namespaces en rooms daar voor aanmaken. Verder heb ik ook voor deze gekozen, omdat Ivo dit mij aangeraden heeft.
 
 Een paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
