@@ -53,6 +53,54 @@ In deze chatroom kun je met andere gebruikers praten en elkaar helpen bij het le
 10. Applicatie voor boekenclubs: Goodreads, Meetup, Bookclubz, Litsy
 * Filters op genre, locatie, interesses, messaging-functies, persoonlijke profielen met foto's en biografieën.
 ***
+
+## Functies voor chatfuncties
+Hier ga ik specifieker onderzoek doen naar chatfuncties en welke functies ik kan gebruiken voor mijn eigen app. Hier ga ik 2 van de bekendste message applicaties voor gebruiken, namelijk WhatsApp en Discord.
+
+* Nieuwe berichtindicator: Visuele aanwijzing dat er een nieuw bericht is binnengekomen.
+
+* Gebruikersnamen gekoppeld aan berichten: Het weergeven van de gebruikersnaam of bijnaam van de afzender naast elk bericht, om de communicatie persoonlijker te maken en gebruikers gemakkelijk te identificeren.
+
+* Aangepaste chatbubbels: Het gebruik van verschillende stijlen of kleuren van chatbubbels om onderscheid te maken tussen inkomende en uitgaande berichten.
+
+* Tijdstempels toevoegen: Het tonen van tijdstempels bij elk bericht om gebruikers inzicht te geven hoe laat een bericht verstuurd is.
+
+* Groepschats: Het mogelijk maken van groepschats, waarbij meerdere gebruikers tegelijkertijd kunnen deelnemen en berichten kunnen uitwisselen binnen een gedeelde ruimte.
+
+|   |   |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/abd66be0-627f-4e7a-a640-cbc6aa35d719) | ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/df7927a3-bc22-417e-adae-8aef9ef876ff) |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/e1c093f6-71f6-4338-9099-7cd786e6cbc6) |   |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/20169e1a-41ad-4f36-9646-a46aba6ac891) |   |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/5fda721e-49e5-4603-8794-423c215af9a3) |   |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/f3c64422-6760-4d6d-b4c1-6062d58ec2a7) |   |
+|---|---|
+| ![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/23a7b996-c3ee-4980-b0cf-8d5c50b684a0) |   |
+
+
+
+***
+
+### Leuke extra toevoegingen
+* Bellen
+* Spraakfunctie
+* Gifs/ stickers
+* Games
+* Indicatie als iemand aan het typen is
+
+| ![Afbeelding 1](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/82d0cd58-f237-430a-8593-16fb16ece257) | ![Afbeelding 2](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/0bae06d3-8bc1-454d-be0a-5b1223e594cf) |
+|---|---|
+| ![Afbeelding 3](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/53242d51-1baa-44d4-890f-e7018d4589e0) | ![Afbeelding 4](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/f77cc8a9-01e0-43d4-a9a4-d8ae76075f29) |
+| ![Afbeelding 5](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/41debfbb-1cac-4040-813a-0f55e51513e9) | ![Afbeelding 6](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/7252e133-c92f-487a-ae56-256490cc8c65) |
+| ![Afbeelding 7](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/199dba02-566b-4ae7-b508-4466be171ccb) | |
+
+
+
+
 ## Bronnen
 ### 1. Dating-applicatie
 * Bumble. (2023). https://bumble.com/
