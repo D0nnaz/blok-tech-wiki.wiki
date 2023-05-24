@@ -16,7 +16,7 @@ https://nl.pinterest.com/pin/422281205841432/
 
 ## Colors
 
-![image](https://user-images.githubusercontent.com/92280247/233799056-50f763b1-9045-4b33-b37c-c8f6a2a9b2c5.png)
+![image](https://github.com/D0nnaz/blok-tech-wiki/assets/92280247/22a03051-3a32-4731-a2d5-a6b1029fd6a6)
 
 ***
 
