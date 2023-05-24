@@ -5,7 +5,7 @@ De data types die ik gebruik zijn: <br>
 
 
 ### How did you structure your database (datamodel)?
-Database: chatlingo
+**Database: chatlingo**
 
 **Collectie "users":** Deze collectie wordt gebruikt om gebruikersinformatie (username & password) op te slaan. 
 
