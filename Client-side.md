@@ -21,7 +21,7 @@
 
 6. Functie displayMessage(): Deze functie is verantwoordelijk voor het weergeven van een chatbericht in de chatbox. Het maakt een nieuw chatbubble (div) aan, stelt de juiste klassen in op basis van de afzender, voegt de username toe, stelt de inhoud van de chatbubbel in en voegt het toe aan de chatbox.
 
-7. Overige hulpprogrammafuncties:
+7. Overige Utility Functions:
     * Functie getMessageClass(): Geeft de class terug op basis van de afzender van het bericht, waarmee de uitlijning van de chatbubbel wordt bepaald (rechts of links).
     * Functie addUsername(): Zorgt er voor dat de username in beeld komt van de sender en voegt een class toe om te zorgend at het rechts of links wordt uitgelijnd.
     * Functie getFormattedTimestamp(): Geeft een opgemaakte tijdstempel terug op basis van de gegeven tijdstempel.
